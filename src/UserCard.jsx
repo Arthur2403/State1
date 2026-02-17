@@ -1,7 +1,7 @@
-function UserCard({name, age}) {
+export default function UserCard({name, age}) {
     return (
         <div>
-            Name: {name}, Age: {age}
+            <p>Name: {name}, Age: {age}</p>
         </div>
     )
 }

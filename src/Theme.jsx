@@ -1,7 +1,7 @@
 import { useState } from 'react'
 
 export default function Theme() {
-    const [isDark, setIsDark] = setState(False)
+    const [isDark, setIsDark] = useState(false)
     function handleClick(){
         setIsDark(!isDark);
     }

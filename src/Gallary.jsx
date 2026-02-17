@@ -1,14 +1,13 @@
 import { useState } from 'react'
 
 
-const images = ["url1.jpg", "url2.jpg", "url3.jpg", "url4.jpg, url5.jpg"]
+const images = ["https://i.imgur.com/1bX5QH6.jpg", "https://i.imgur.com/MK3eW3Am.jpg", "https://i.imgur.com/lICfvbD.jpg"]
 
 
 export default function Gallery() {
     const [index, setIndex] = useState(0)
-
     function handleNextClick(){
-        if(index == 4){
+        if(index == 2){
             setIndex(0)
         }
         else{
@@ -17,7 +16,7 @@ export default function Gallery() {
     }
     function handlePreviousClick(){
         if(index == 0){
-            setIndex(4)
+            setIndex(2)
         }
         else{
             setIndex(index - 1)
@@ -28,7 +27,7 @@ export default function Gallery() {
         <div>
             <button onClick={handleNextClick}>Next</button>
             <button onClick={handlePreviousClick}>Previous</button>
-            <img scr = {images[index]} />
+            <img src = {images[index]} />
         </div>
     )
 }
